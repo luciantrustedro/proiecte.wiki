@@ -2,4 +2,4 @@
 * Eu ma gandeam la ceva in precum https://www.quizup.com/en, doar sa nu fie aplicatie pe mobil ci pe o pagina web. Mna... ar fi fain si aplicatie de mobil dar acolo cred ca e mai mult de lucru.
 * Eu pot sa fac lista de intrebari, raspunsuri, caut poze/ clipuri relevante etc.
 * Scopul acestui joc este de a-i informa si de a testa cunostintele utilizatorilor.  
-* ** Daca sunt doritori ma puteti gasi la aceasta adresa lucian@trusted.ro**
+* **Daca sunt doritori ma puteti gasi la aceasta adresa lucian@trusted.ro**
